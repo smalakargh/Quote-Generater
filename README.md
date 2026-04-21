@@ -1,2 +1,2 @@
 # Quote-Generater
-you can generate quote randomly and send to anyone
+I recently Updated from Primary account
